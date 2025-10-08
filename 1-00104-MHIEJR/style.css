@@ -1,0 +1,97 @@
+/* ======= Style Umum ======= */
+body {
+  font-family: 'Segoe UI', sans-serif;
+  background-color: #eef5ff;
+  color: #333;
+  margin: 0;
+  padding: 0;
+}
+
+/* ======= Header ======= */
+header {
+  background-color: #000000;
+  color: white;
+  text-align: center;
+  padding: 25px 0;
+}
+
+header h1 {
+  margin: 0;
+  font-size: 32px;
+}
+
+nav {
+  margin-top: 10px;
+}
+
+nav a {
+  color: white;
+  text-decoration: none;
+  font-weight: 600;
+  margin: 0 15px;
+}
+
+nav a:hover,
+nav a.active {
+  text-decoration: underline;
+}
+
+/* ======= Konten Utama ======= */
+.content {
+  background-color: white;
+  width: 80%;
+  margin: 40px auto;
+  padding: 40px;
+  border-radius: 20px;
+  box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+}
+
+.content h2 {
+  color: #000000;
+  margin-bottom: 20px;
+}
+
+/* ======= Profil ======= */
+.profil {
+  display: flex;
+  align-items: flex-start;
+  gap: 30px;
+  text-align: justify;
+}
+
+.profil img {
+  width: 250px;
+  height: auto;
+  border-radius: 15px;
+  object-fit: cover;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.2);
+}
+
+.deskripsi {
+  flex: 1;
+  line-height: 1.8;
+}
+
+.nama {
+  color: #000000;
+  font-weight: bold;
+}
+
+/* ======= Kontak ======= */
+.kontak a {
+  color: #004bae;
+  text-decoration: none;
+}
+
+.kontak a:hover {
+  text-decoration: underline;
+}
+
+/* ======= Footer ======= */
+footer {
+  background-color: #000000;
+  color: white;
+  text-align: center;
+  padding: 15px 0;
+  margin-top: 50px;
+}
